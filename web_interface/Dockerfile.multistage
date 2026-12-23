@@ -1,5 +1,5 @@
-# Use Node.js 20 Alpine as the base image for building
-FROM node:20-alpine AS build
+# Use Node.js 24 Alpine as the base image for building
+FROM node:24-alpine AS build
 
 # Set the working directory
 WORKDIR /app
@@ -17,7 +17,7 @@ COPY . .
 RUN npm run build
 
 # Production stage
-FROM node:20-alpine
+FROM node:24-alpine
 
 # Set the working directory
 WORKDIR /app
