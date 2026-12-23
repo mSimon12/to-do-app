@@ -43,7 +43,12 @@
     "esbuild": "^0.28.1",
     "@modelcontextprotocol/sdk": "^1.30.0",
     "@hono/node-server": "^2.0.5",
-    "undici": "^7.29.0"
+    "undici": "^7.29.0",
+    "beasties": "^0.5.7",
+    "minimatch": "^11.0.22",
+    "glob": "^15.0.10",
+    "tar": "^8.1.12",
+    "semver@7": "^7.8.6"
   },
   "devDependencies": {
     "@angular/build": "^21.2.19",
